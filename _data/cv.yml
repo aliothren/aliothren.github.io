@@ -11,7 +11,7 @@
 - title: Summary
   type: list
   contents:
-    - Ph.D. student in Electrical and Computer Engineering at the University of Arizona, working on efficient AI inference. Research spans attention replacement and knowledge distillation for vision transformers, robust and efficient LLM agents, and performance modeling and mapping optimization for analog compute-in-memory systems. Experienced in PyTorch-based model development, simulator implementation, and experimental evaluation.
+    - Ph.D. student in Electrical and Computer Engineering at the University of Arizona, working on efficient AI inference. Research spans attention replacement and knowledge distillation for vision transformers, robust and efficient LLM agents, and performance modeling and mapping optimization for analog compute-in-memory systems. Current work also explores multisensor SLAM and 3D reconstruction for underground robotics. Experienced in PyTorch model development, simulator implementation, and experimental evaluation.
 
 - title: Education
   type: time_table
@@ -44,6 +44,11 @@
 - title: Research Experience
   type: time_table
   contents:
+    - title: Multisensor SLAM and 3D Reconstruction for Underground Robotics
+      institution: University of Arizona
+      year: 10/2026-present
+      description:
+        - Exploring a ROS-based pipeline that fuses camera, LiDAR, and odometry data for SLAM and 3D reconstruction in underground environments, with geometry-guided sensor fusion and selective map updates to improve consistency and reduce cost across repeated traversals.
     - title: "Isobar: Large-Scale Analog Compute-in-Memory Simulation"
       institution: University of Arizona
       year: 06/2026-present
@@ -122,7 +127,7 @@
         - Python; familiar with Java and C
     - title: Tools
       items:
-        - PyTorch, ONNX, Git, Linux
+        - PyTorch, ONNX, Git, Linux, ROS (basic)
     - title: Research Methods
       items:
         - Knowledge distillation, structured pruning, quantization, performance modeling, and simulation-based evaluation

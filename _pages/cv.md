@@ -5,7 +5,7 @@ title: cv
 heading: Curriculum Vitae
 nav: true
 nav_order: 4
-cv_pdf: CV2026_YuxinRen.pdf # you can also use external links here
+cv_pdf: CV2026_Yuxin_Ren.pdf # you can also use external links here
 description: 
 toc:
   sidebar: left
